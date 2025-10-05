@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Contact Manager Dashboard</title>
+</head>
+<body class="bg-gray-100">
+
+  <div class="flex h-screen">
+    <aside class="w-64 bg-white shadow-md hidden md:block">
+      <div class="px-6 py-4 flex items-center space-x-2">
+        <span class="bg-green-600 text-white p-2 rounded-full">CM</span>
+        <span class="font-bold text-xl text-gray-800">Contact</span>
+      </div>
+      <nav class="mt-6 space-y-2">
+        <a href="#" class="block px-6 py-2 text-gray-700 hover:bg-green-100 rounded">All Contacts</a>
+        <a href="#" class="block px-6 py-2 text-gray-700 hover:bg-green-100 rounded">Favorites</a>
+        <a href="#" class="block px-6 py-2 text-gray-700 hover:bg-green-100 rounded">Groups</a>
+        <a href="#" class="block px-6 py-2 text-gray-700 hover:bg-green-100 rounded">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col">
+      <header class="bg-white shadow px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-semibold text-gray-800">Contacts</h1>
+        <div class="flex items-center space-x-4">
+          <label for="modal-toggle" class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700 cursor-pointer">
+            + Add New Contact
+          </label>
+          <div class="h-8 w-8 rounded-full bg-gray-300 flex items-center justify-center">U</div>
+        </div>
+      </header>
+      <input type="checkbox" id="modal-toggle" class="hidden peer" />
+      <div class="fixed inset-0 bg-black bg-opacity-50 hidden peer-checked:flex justify-center items-center z-50">
+        <div class="bg-white rounded-lg shadow-lg w-96 p-6 relative">
+          <h2 class="text-xl font-semibold text-gray-800 mb-4">Add New Contact</h2>
+
+          <form class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700">First Name</label>
+              <input type="text" class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="Enter first name">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Last Name</label>
+              <input type="text" class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="Enter last name">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Profile Image</label>
+              <input type="file" class="mt-1 block w-full text-sm text-gray-600 border border-gray-300 rounded-lg px-3 py-2 cursor-pointer">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Phone Number</label>
+              <input type="tel" class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="Enter phone number">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Birthday</label>
+              <input type="date" class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2">
+            </div>
+            <div class="flex justify-end space-x-3 pt-4">
+              <label for="modal-toggle" class="px-4 py-2 border border-gray-300 rounded-lg text-gray-600 hover:bg-gray-100 cursor-pointer">Cancel</label>
+              <button type="submit" class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700">Save</button>
+            </div>
+          </form>
+          <label for="modal-toggle" class="absolute top-2 right-2 text-gray-400 hover:text-gray-600 cursor-pointer">✕</label>
+        </div>
+      </div>
+      <section class="p-6 overflow-x-auto">
+        <table class="w-full border-collapse bg-white shadow rounded-lg overflow-hidden">
+          <thead class="bg-gray-100">
+            <tr>
+              <th class="text-left px-6 py-3 font-semibold text-gray-600">Name</th>
+              <th class="text-left px-6 py-3 font-semibold text-gray-600">Email</th>
+              <th class="text-left px-6 py-3 font-semibold text-gray-600">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-6 py-3 flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40?img=1" class="w-10 h-10 rounded-full" alt="">
+                <span class="text-gray-800">Jane Doe</span>
+              </td>
+              <td class="px-6 py-3 text-gray-600">jane@example.com</td>
+              <td class="px-6 py-3">
+                <button class="text-green-600 hover:underline">Edit</button>
+              </td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-6 py-3 flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40?img=2" class="w-10 h-10 rounded-full" alt="">
+                <span class="text-gray-800">John Smith</span>
+              </td>
+              <td class="px-6 py-3 text-gray-600">john@example.com</td>
+              <td class="px-6 py-3">
+                <button class="text-green-600 hover:underline">Edit</button>
+              </td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-6 py-3 flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40?img=3" class="w-10 h-10 rounded-full" alt="">
+                <span class="text-gray-800">Emily White</span>
+              </td>
+              <td class="px-6 py-3 text-gray-600">emily@example.com</td>
+              <td class="px-6 py-3">
+                <button class="text-green-600 hover:underline">Edit</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

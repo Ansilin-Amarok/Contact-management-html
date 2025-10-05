@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Login | Contact Management System</title>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-xl rounded-xl w-full max-w-md p-8 space-y-6">
+    <div class="text-center">
+      <div class="mx-auto bg-gradient-to-tr from-green-500 to-green-700 w-16 h-16 flex items-center justify-center rounded-full shadow-md">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M6 2C4.9 2 4 2.9 4 4v16c0 1.1.9 2 2 2h12c.55 0 1-.45 1-1v-2h1c.55 0 1-.45 1-1V6c0-.55-.45-1-1-1h-1V3c0-.55-.45-1-1-1H6zm6 5c1.38 0 2.5 1.12 2.5 2.5S13.38 12 12 12s-2.5-1.12-2.5-2.5S10.62 7 12 7zm-5 10c0-2 4-3.1 5-3.1s5 1.1 5 3.1V18H7v-1z"/>
+        </svg>
+      </div>
+      <h1 class="mt-4 text-2xl font-bold text-gray-800">Login</h1>
+      <p class="text-gray-500 text-sm">Access your account</p>
+    </div>
+    <form action="#" method="POST" class="space-y-5">
+      <div>
+        <label for="email" class="block text-gray-600 font-medium">Email</label>
+        <input type="email" id="email" name="email" required
+               class="w-full mt-2 px-4 py-3 border rounded-lg shadow-sm focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none"/>
+      </div>
+
+      <div>
+        <label for="password" class="block text-gray-600 font-medium">Password</label>
+        <input type="password" id="password" name="password" required
+               class="w-full mt-2 px-4 py-3 border rounded-lg shadow-sm focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none"/>
+      </div>
+
+      <div class="flex items-center justify-between">
+        <label class="flex items-center space-x-2 text-sm text-gray-600">
+          <input type="checkbox" class="rounded text-green-600 focus:ring-green-500">
+          <span>Remember Me</span>
+        </label>
+        <a href="#" class="text-sm text-green-600 hover:underline">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="w-full py-3 bg-green-600 text-white rounded-lg shadow-md font-semibold hover:bg-green-700 transition">
+        Login
+      </button>
+    </form>
+    <p class="text-center text-sm text-gray-600">
+      Don’t have an account? 
+      <a href="Register.html" class="text-green-600 hover:underline font-medium">Register</a>
+    </p>
+  </div>
+
+</body>
+</html>
